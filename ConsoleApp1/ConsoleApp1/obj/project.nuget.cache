@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pJedtbb0pBU=",
+  "success": true,
+  "projectFilePath": "D:\\Users\\HUAWEI\\source\\repos\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HUAWEI\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}

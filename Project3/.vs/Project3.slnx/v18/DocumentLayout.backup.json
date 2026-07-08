@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\HUAWEI\\source\\allproject\\project\\Project3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70DC5C7E-B49F-4095-AD3D-17D0E30487A5}|Project3\\Project3.vcxproj|D:\\Users\\HUAWEI\\source\\allproject\\project\\Project3\\Project3\\test1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{70DC5C7E-B49F-4095-AD3D-17D0E30487A5}|Project3\\Project3.vcxproj|solutionrelative:Project3\\test1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test1.cpp",
+              "DocumentMoniker": "D:\\Users\\HUAWEI\\source\\allproject\\project\\Project3\\Project3\\test1.cpp",
+              "RelativeDocumentMoniker": "Project3\\test1.cpp",
+              "ToolTip": "D:\\Users\\HUAWEI\\source\\allproject\\project\\Project3\\Project3\\test1.cpp",
+              "RelativeToolTip": "Project3\\test1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-07T09:30:37.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
